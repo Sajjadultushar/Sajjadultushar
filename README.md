@@ -1,6 +1,6 @@
 ### Hi there 👋, My name is Sajjadul Haque Tushar
 #### Learning, Building & Growing as a Web Developer
-![Learning, Building & Growing as a Web Developer](https://github.com)
+![Learning, Building & Growing as a Web Developer](https://github.com/Sajjadultushar/Sajjadultushar/blob/main/github_banner_tushar_v2.svg)
 
 Web Developer | MERN Stack Learner Building projects, learning by doing, and improving every day ...... 
 
@@ -12,18 +12,20 @@ Skills: C/C++/C#/Talwind CSS/bootstrap/ JS / HTML / CSS
 - ⚡ Fun fact: I'm passionate to grow as a developer 
 
 
-[<img src='https://jsdelivr.net' alt='github' height='40'>](https://github.com)  [<img src='https://jsdelivr.net' alt='facebook' height='40'>](https://facebook.com)  
+[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/Sajjadultushar)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/facebook.svg' alt='facebook' height='40'>](https://www.facebook.com/https://www.facebook.com/mohammad.sajjadul.haque.tushar.2025/)  
 
-<a href='https://github.com'><img src='https://githubusercontent.com' width='40' height='40'></a> <a href='https://github.com'><img src='https://githubusercontent.com' width='40' height='40'></a> <a href='https://github.com'><img src='https://githubusercontent.com' width='40' height='40'></a> <a href='https://github.com'><img src='https://githubusercontent.com' width='35' height='35'></a> <a href='https://github.com'><img src='https://githubusercontent.com' width='35' height='35'></a> 
+<a href='https://archiveprogram.github.com/'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/acbadge.gif' width='40' height='40'></a> <a href='https://docs.github.com/en/developers'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/devbadge.gif' width='40' height='40'></a> <a href='https://github.com/pricing'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/pro.gif' width='40' height='40'></a> <a href='https://stars.github.com/'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/starbadge.gif' width='35' height='35'></a> <a href='https://docs.github.com/en/github/supporting-the-open-source-community-with-github-sponsors'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/sponsorbadge.gif' width='35' height='35'></a> 
 
-[![trophy](https://vercel.app)](https://github.com)
+[![trophy](https://github-profile-trophy.vercel.app/?username=Sajjadultushar)](https://github.com/ryo-ma/github-profile-trophy)
 
-[![Top Langs](https://vercel.app)](https://github.com)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Sajjadultushar)](https://github.com/anuraghazra/github-readme-stats)
 
-![GitHub stats](https://vercel.app)  
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=Sajjadultushar&show_icons=true&count_private=true)  
 
-![Vaunt Badge](https://vaunt.dev)  
+![Vaunt Badge](https://api.vaunt.dev/v1/github/entities/Sajjadultushar/contributions?format=svg&private=true)  
 
-![GitHub metrics](https://lecoq.io)  
+![GitHub metrics](https://metrics.lecoq.io/Sajjadultushar)  
 
-![GitHub streak stats](https://demolab.com)  
+![GitHub streak stats](https://streak-stats.demolab.com/?user=Sajjadultushar)  
+
+eta amar code ekhane koi korbo
