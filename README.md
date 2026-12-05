@@ -4,9 +4,9 @@
 
 Web Developer | MERN Stack Learner Building projects, learning by doing, and improving every day ...... 
 
-Skills: C / C++ / C# / Tailwind CSS / Bootstrap / JS / HTML / CSS
+Skills: C/C++/C#/Talwind CSS/bootstrap/ JS / HTML / CSS
 
-- 🌱 I’m currently learning JavaScript 
+- 🌱 I’m currently learning Javascript 
 - 💬 Ask me about my passion or my skills 
 - 📫 How to reach me: sajjadultushar9@gmail.com 
 - ⚡ Fun fact: I'm passionate to grow as a developer 
