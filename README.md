@@ -1,6 +1,7 @@
 ### Hi there 👋, My name is Sajjadul Haque Tushar
 #### Learning, Building & Growing as a Web Developer
-![Learning, Building & Growing as a Web Developer]![Banner](https://githubusercontent.com)
+![Banner](https://githubusercontent.com)
+
 
 
 
