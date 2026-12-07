@@ -1,51 +1,95 @@
-<div align="center">
-  <img src="https://github.com" alt="Banner" width="100%" />
-  <br/><br/>
-  <img src="https://githubusercontent.com" width="130" height="130" style="border-radius: 50%;" alt="Avatar" />
-  <h1>Hi there 👋, I'm Sajjadul Haque Tushar</h1>
-  <h4>Learning, Building & Growing as a Web Developer</h4>
-  <p>Web Developer | MERN Stack Learner • Building projects, learning by doing, and improving every day.</p>
-  
-  <!-- সামাজিক যোগাযোগ মাধ্যম ও ব্যাজসমূহ -->
-  <p>
-    <a href="https://github.com"><img src="https://shields.io" /></a>
-    <a href="https://facebook.com"><img src="https://shields.io" /></a>
-    <a href="mailto:sajjadultushar9@gmail.com"><img src="https://shields.io" /></a>
-  </p>
-</div>
+<h1 align="center">Hi 👋, I'm Sajjadul Haque Tushar</h1>
+<h3 align="center">Learning, Building & Growing as a Web Developer</h3>
 
----
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=sajjadultushar&label=Profile%20views&color=0e75b6&style=flat" alt="sajjadultushar" /> </p>
 
-### 👨‍💻 About Me & Tech Stack
-- 🌱 Learning **JavaScript & MERN Stack**
-- 💬 Ask me about **Web Development, C, C++, C#, or Frontend Design**
-- 📫 Reach me at: **sajjadultushar9@gmail.com**
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sajjadultushar" alt="sajjadultushar" /></a> </p>
 
-<p align="center">
-  <img src="https://skillicons.dev" alt="Skills" />
+- 🌱 I’m currently learning **JavaScript**
+
+- 📝 I regularly write articles on [https://www.facebook.com/mohammad.sajjadul.haque.tushar.2025/](https://www.facebook.com/mohammad.sajjadul.haque.tushar.2025/)
+
+- 💬 Ask me about **javascript**
+
+- 📫 How to reach me **sajjadultushar9@gmail.com**
+
+- ⚡ Fun fact **I think i am passionate to grow as a developer**
+
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://fb.com/https://www.facebook.com/mohammad.sajjadul.haque.tushar.2025/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://www.facebook.com/mohammad.sajjadul.haque.tushar.2025/" height="30" width="40" /></a>
 </p>
 
----
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
 
-### 🏆 Trophies & Stats
-<p align="center">
-  <img src="https://vercel.app" />
-  <img src="https://vercel.app" />
-  <img src="https://vercel.app" />
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sajjadultushar&show_icons=true&locale=en&layout=compact" alt="sajjadultushar" /></p>
+
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sajjadultushar&show_icons=true&locale=en" alt="sajjadultushar" /></p>
+
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sajjadultushar&" alt="sajjadultushar" /></p>
+
+<h1 align="center">Hi 👋, I'm Sajjadul Haque Tushar</h1>
+<h3 align="center">Learning, Building & Growing as a Web Developer</h3>
+
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=sajjadultushar&label=Profile%20views&color=0e75b6&style=flat" alt="sajjadultushar" /> </p>
+
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sajjadultushar" alt="sajjadultushar" /></a> </p>
+
+- 🌱 I’m currently learning **JavaScript**
+
+- 📝 I regularly write articles on [https://www.facebook.com/mohammad.sajjadul.haque.tushar.2025/](https://www.facebook.com/mohammad.sajjadul.haque.tushar.2025/)
+
+- 💬 Ask me about **javascript**
+
+- 📫 How to reach me **sajjadultushar9@gmail.com**
+
+- ⚡ Fun fact **I think i am passionate to grow as a developer**
+
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://fb.com/https://www.facebook.com/mohammad.sajjadul.haque.tushar.2025/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://www.facebook.com/mohammad.sajjadul.haque.tushar.2025/" height="30" width="40" /></a>
 </p>
 
----
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
 
-### 🟩 Contribution Activity Graph
-<p align="center">
-  <img src="https://vercel.app" />
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sajjadultushar&show_icons=true&locale=en&layout=compact" alt="sajjadultushar" /></p>
+
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sajjadultushar&show_icons=true&locale=en" alt="sajjadultushar" /></p>
+
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sajjadultushar&" alt="sajjadultushar" /></p>
+
+<h1 align="center">Hi 👋, I'm Sajjadul Haque Tushar</h1>
+<h3 align="center">Learning, Building & Growing as a Web Developer</h3>
+
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=sajjadultushar&label=Profile%20views&color=0e75b6&style=flat" alt="sajjadultushar" /> </p>
+
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sajjadultushar" alt="sajjadultushar" /></a> </p>
+
+- 🌱 I’m currently learning **JavaScript**
+
+- 📝 I regularly write articles on [https://www.facebook.com/mohammad.sajjadul.haque.tushar.2025/](https://www.facebook.com/mohammad.sajjadul.haque.tushar.2025/)
+
+- 💬 Ask me about **javascript**
+
+- 📫 How to reach me **sajjadultushar9@gmail.com**
+
+- ⚡ Fun fact **I think i am passionate to grow as a developer**
+
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://fb.com/https://www.facebook.com/mohammad.sajjadul.haque.tushar.2025/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://www.facebook.com/mohammad.sajjadul.haque.tushar.2025/" height="30" width="40" /></a>
 </p>
 
----
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
 
-### 📌 My Repositories
-<p align="center">
-  <a href="https://github.com"><img src="https://vercel.app" /></a>
-  <a href="https://github.com"><img src="https://vercel.app" /></a>
-  <a href="https://github.com"><img src="https://vercel.app" /></a>
-</p>
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sajjadultushar&show_icons=true&locale=en&layout=compact" alt="sajjadultushar" /></p>
+
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sajjadultushar&show_icons=true&locale=en" alt="sajjadultushar" /></p>
+
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sajjadultushar&" alt="sajjadultushar" /></p>
+
+![Vaunt Achievements](https://vaunt.dev)
+![Vaunt Card](https://vaunt.dev)
