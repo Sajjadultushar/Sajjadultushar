@@ -2,9 +2,6 @@
 #### Learning, Building & Growing as a Web Developer
 ![Banner](https://githubusercontent.com)
 
-
-
-
 Web Developer | MERN Stack Learner Building projects, learning by doing, and improving every day ...... 
 
 Skills: C/C++/C#/Talwind CSS/bootstrap/ JS / HTML / CSS
