@@ -1,81 +1,27 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A1A1B27%2C100%3ABF91F3&height=180&section=header&text=Sajjadul%20Haque%20Tushar&fontSize=50&fontColor=70A5FD&fontAlignY=35&desc=Computer%20Science%20%26%20Engineering%20Student%20%7C%20Aspiring%20Full%20Stack%20Developer%20%7C%20Passionate%20About%20Building%20Scalable%20%26%20Innovative%20Software%20Solutions&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Header banner" />
+# 💫 About Me:
+Hi, I'm Sajjadul Haque Tushar 👋<br><br>🎓 Computer Science & Engineering Student<br>💻 Intermediate Programmer<br>🌱 Currently Learning JavaScript & Web Development<br>🚀 Aspiring Full Stack Developer<br>🛠️ Passionate about Coding, Software Development & Problem Solving<br>📚 Always Learning, Always Growing<br>⚡ Turning Ideas into Code
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira%20Code&weight=500&size=22&pause=1000&color=10B981&center=true&vCenter=true&width=600&height=48&lines=Full-stack%20developer;Building%20things%20for%20the%20web;Always%20learning" alt="Typing SVG" />
-</p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=https%3A%2F%2Fgithub.com%2FSajjadultushar&label=Profile%20views&color=0e75b6&style=flat" alt="https://github.com/Sajjadultushar" />
-</p>
+## 🌐 Socials:
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/mohammad.sajjadul.haque.tushar.2025) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sajjadultushar9@gmail.com) 
 
-## About Me
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Sajjadultushar&theme=neon&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=Sajjadultushar&theme=neon&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Sajjadultushar&theme=neon&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-👋 Hi, I'm Sajjadul Haque Tushar, a Computer Science & Engineering student passionate about software development, problem-solving, and modern web technologies.
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=Sajjadultushar&theme=radical&no-frame=false&no-bg=false&margin-w=4)
 
-💻 I enjoy transforming ideas into functional applications and continuously expanding my technical knowledge through hands-on projects and practical learning.
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=radical)
 
-🚀 My goal is to become a skilled Full Stack Developer capable of building efficient, scalable, and user-focused applications.
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=Sajjadultushar&limit=5&theme=radical&combine_all_yearly_contributions=true)
 
-🌱 Currently exploring JavaScript and modern web development while strengthening my foundation in programming and software engineering.
+---
+[![](https://komarev.com/ghpvc/?username=Sajjadultushar&icon=2&color=0)](https://visitcount.itsvg.in)
 
-📌 I believe in continuous learning, clean code, and building projects that create real value.
-
-- 🔭 I'm currently working on **academic and personal software development projects**
-- 🌱 I'm currently learning **JavaScript, modern web technologies, and Full Stack Development**
-- 👯 I'm looking to collaborate on **Improving problem-solving skills and software development fundamentals**
-- 💬 Ask me about **Exploring C, C++, Python, C#, HTML, CSS, and JavaScript**
-- ⚡ Fun fact: I see every line of code as a step toward becoming the developer I aspire to be. Always curious, always building, always evolving.
-
-## Featured Projects
-
-<p align="center">
-  <a href="https://github.com/https://github.com/Sajjadultushar/Furino--Management--system"><img src="https://github-readme-stats.vercel.app/api/pin/?username=https%3A%2F%2Fgithub.com%2FSajjadultushar&repo=Furino--Management--system&theme=tokyonight&hide_border=true" alt="Furino--Management--system" /></a>
-</p>
-
-## 🎤 Talks & Conferences
-
-- **Speaker** · [Talk title](https://example.com) at *Conference Name* (2026)
-- **Attendee** · *Google I/O Extended* (2025)
-
-## 🏅 Achievements & Certifications
-
-- 🥇 Winner, *Hackathon Name* (2026)
-- ☁️ AWS Certified Developer – Associate
-
-## 💼 Experience
-
-- **Software Engineer** @ Company · 2024 – present
-- **Intern** @ Company · 2023
-
-## 📫 Open to opportunities
-
-I'm open to **full-time roles** and **freelance projects**. Reach me at you@example.com.
-
-## Connect with me
-
-<p align="left">
-  <a href="mailto:sajjadultushar9@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
-## Tech Stack
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=js,cs,cpp,html,css,git,github,vscode,figma&perline=10" alt="Tech stack" />
-</p>
-
-## GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=https%3A%2F%2Fgithub.com%2FSajjadultushar&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=https%3A%2F%2Fgithub.com%2FSajjadultushar&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=https%3A%2F%2Fgithub.com%2FSajjadultushar&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
-## Contribution Activity
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/https://github.com/Sajjadultushar/https://github.com/Sajjadultushar/output/github-snake.svg" alt="Contribution snake" />
-</p>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
