@@ -1,6 +1,6 @@
 ### Hi there 👋, My name is Sajjadul Haque Tushar
 #### Learning, Building & Growing as a Web Developer
-![Learning, Building & Growing as a Web Developer](https://github.com/Sajjadultushar/Sajjadultushar/blob/main/github_banner_tushar_v2.svg)
+![Learning, Building & Growing as a Web Developer](https://github.com/Sajjadultushar/Sajjadultushar/blob/main/Neon Cyberpunk Developer Banner.png)
 
 Web Developer | MERN Stack Learner Building projects, learning by doing, and improving every day ...... 
 
