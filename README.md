@@ -26,4 +26,4 @@ Skills: C/C++/C#/Talwind CSS/bootstrap/ JS / HTML / CSS
 
 ![GitHub metrics](https://metrics.lecoq.io/Sajjadultushar) 
 
-![GitHub streak stats](https://streak-stats.demolab.com/?user=Sajjadultushar)
+![GitHub streak stats](https://streak-stats.demolab.com/?user=Sajjadultushar&timezone=Asia/Dhaka&v=2)
