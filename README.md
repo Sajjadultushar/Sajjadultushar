@@ -25,5 +25,5 @@ Skills: C/C++/C#/Talwind CSS/bootstrap/ JS / HTML / CSS
 ![Vaunt Badge](https://api.vaunt.dev/v1/github/entities/Sajjadultushar/contributions?format=svg&private=true) 
 
 ![GitHub metrics](https://metrics.lecoq.io/Sajjadultushar) 
+![GitHub streak stats](https://demolab.com)
 
-![GitHub streak stats](https://streak-stats.demolab.com/?user=Sajjadultushar) 
